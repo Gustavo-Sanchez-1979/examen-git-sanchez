@@ -1,0 +1,4 @@
+#línea para ignorar todos los archivos con la extensión 
+*.log
+#ignorar una carpeta llamada 
+*notas/
